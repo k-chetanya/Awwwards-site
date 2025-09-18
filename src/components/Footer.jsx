@@ -14,7 +14,7 @@ const Footer = () => {
         
         {/* © Notice */}
         <p className="text-center font-light md:text-left">
-          © Nova 2024. All rights reserved.
+          © Chetanya 2025. All rights reserved.
         </p>
 
         {/* Social Links */}
