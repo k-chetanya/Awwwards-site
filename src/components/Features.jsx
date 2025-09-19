@@ -59,7 +59,7 @@ const BentoCard = ({src,title,description}) => {
 
 const Features = () => {
   return (
-    <section className='bg-black p-32 '>
+    <section className='bg-black p-4 sm:p-6 md:p-8 lg:16 xl:p-32 '>
         <div className="container mx-auto px-3 md:px-10">
             <div className="px-5 py-32">
                 <p className="font-circular-web text-lg text-blue-50">

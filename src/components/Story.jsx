@@ -101,7 +101,8 @@ const Story = () => {
                 </div>
             </div>
 
-            <div className="-mt-80 flex w-full justify-center md:-mt-64 md:me-44 md:justify-end ">
+            <div className="-mt-80 sm:-mt-150 md:-mt-60 lg:-mt-44  flex w-full justify-center md:me-44 md:justify-end">
+
               <div className="flex h-full w-fit flex-col items-center md:items-start">
                  <p className="mt-3 max-w-sm text-center font-circular-web text-violet-50 md:text-start">
               Where realms converge, lies Zentry and the boundless pillar.
